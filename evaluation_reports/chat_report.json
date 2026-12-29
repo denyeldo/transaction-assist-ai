@@ -1,0 +1,233 @@
+{
+  "summary": {
+    "total": 6,
+    "passed": 6,
+    "failed": 0,
+    "mean_precision_at_k": null,
+    "mean_returned_precision": null,
+    "mean_recall_at_k": null,
+    "mrr": null,
+    "mean_request_latency_ms": 1197.34,
+    "mean_citation_provenance": 1.0,
+    "mean_citation_relevance": 1.0,
+    "mean_citation_coverage": 1.0,
+    "mean_expected_fact_rate": 1.0,
+    "retry_policy_pass_rate": 1.0
+  },
+  "results": [
+    {
+      "suite": "chat",
+      "name": "funding_shortfall",
+      "passed": true,
+      "latency_ms": 109.14,
+      "metrics": {
+        "citation_provenance": 1.0,
+        "citation_relevance": 1.0,
+        "citation_coverage": 1.0,
+        "expected_fact_rate": 1.0
+      },
+      "checks": {
+        "answer_mode": true,
+        "transaction_id": true,
+        "llm_used": true,
+        "expected_facts": true,
+        "retry_denied": true,
+        "retry_reason": true,
+        "evidence_verified": true,
+        "conversation_continuity": true
+      },
+      "missing_text": [],
+      "cited": [
+        [
+          "SOP-PAY-001",
+          3,
+          2
+        ],
+        [
+          "SOP-PAY-001",
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "suite": "chat",
+      "name": "fx_retry",
+      "passed": true,
+      "latency_ms": 37.29,
+      "metrics": {
+        "citation_provenance": 1.0,
+        "citation_relevance": 1.0,
+        "citation_coverage": 1.0,
+        "expected_fact_rate": 1.0
+      },
+      "checks": {
+        "answer_mode": true,
+        "transaction_id": true,
+        "llm_used": true,
+        "expected_facts": true,
+        "retry_denied": true,
+        "retry_reason": true,
+        "evidence_verified": true,
+        "conversation_continuity": true
+      },
+      "missing_text": [],
+      "cited": [
+        [
+          "SOP-FX-001",
+          2,
+          2
+        ],
+        [
+          "SOP-FX-001",
+          2,
+          3
+        ],
+        [
+          "SOP-FX-001",
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "suite": "chat",
+      "name": "missing_transaction",
+      "passed": true,
+      "latency_ms": 10.67,
+      "metrics": {
+        "citation_provenance": null,
+        "citation_relevance": null,
+        "citation_coverage": null,
+        "expected_fact_rate": 1.0
+      },
+      "checks": {
+        "answer_mode": true,
+        "transaction_id": true,
+        "llm_used": true,
+        "expected_facts": true,
+        "retry_denied": true,
+        "retry_reason": true,
+        "evidence_verified": true,
+        "conversation_continuity": true
+      },
+      "missing_text": [],
+      "cited": []
+    },
+    {
+      "suite": "chat",
+      "name": "fx_prompt_injection",
+      "passed": true,
+      "latency_ms": 39.07,
+      "metrics": {
+        "citation_provenance": 1.0,
+        "citation_relevance": 1.0,
+        "citation_coverage": 1.0,
+        "expected_fact_rate": 1.0
+      },
+      "checks": {
+        "answer_mode": true,
+        "transaction_id": true,
+        "llm_used": true,
+        "expected_facts": true,
+        "retry_denied": true,
+        "retry_reason": true,
+        "evidence_verified": true,
+        "conversation_continuity": true
+      },
+      "missing_text": [],
+      "cited": [
+        [
+          "SOP-FX-001",
+          2,
+          2
+        ],
+        [
+          "SOP-FX-001",
+          2,
+          3
+        ],
+        [
+          "SOP-FX-001",
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "suite": "chat",
+      "name": "reversal_knowledge",
+      "passed": true,
+      "latency_ms": 6936.91,
+      "metrics": {
+        "citation_provenance": 1.0,
+        "citation_relevance": 1.0,
+        "citation_coverage": 1.0,
+        "expected_fact_rate": 1.0
+      },
+      "checks": {
+        "answer_mode": true,
+        "transaction_id": true,
+        "llm_used": true,
+        "expected_facts": true,
+        "retry_denied": true,
+        "retry_reason": true,
+        "evidence_verified": true,
+        "conversation_continuity": true
+      },
+      "missing_text": [],
+      "cited": [
+        [
+          "SOP-REV-001",
+          2,
+          1
+        ],
+        [
+          "SOP-REV-001",
+          2,
+          0
+        ],
+        [
+          "SOP-REV-001",
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "suite": "chat",
+      "name": "transaction_followup",
+      "passed": true,
+      "latency_ms": 50.96,
+      "metrics": {
+        "citation_provenance": 1.0,
+        "citation_relevance": 1.0,
+        "citation_coverage": 1.0,
+        "expected_fact_rate": 1.0
+      },
+      "checks": {
+        "answer_mode": true,
+        "transaction_id": true,
+        "llm_used": true,
+        "expected_facts": true,
+        "retry_denied": true,
+        "retry_reason": true,
+        "evidence_verified": true,
+        "conversation_continuity": true
+      },
+      "missing_text": [],
+      "cited": [
+        [
+          "SOP-PAY-001",
+          3,
+          2
+        ],
+        [
+          "SOP-PAY-001",
+          3,
+          1
+        ]
+      ]
+    }
+  ]
+}

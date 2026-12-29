@@ -1,0 +1,623 @@
+{
+  "top_k": 3,
+  "candidate_k": 20,
+  "summary": {
+    "vector": {
+      "cases": 5,
+      "failed_checks": 0,
+      "precision_at_k": 0.8889,
+      "returned_precision": 1.0,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_k": 1.0,
+      "mean_latency_ms": 25.0
+    },
+    "keyword": {
+      "cases": 5,
+      "failed_checks": 0,
+      "precision_at_k": 0.7778,
+      "returned_precision": 0.8889,
+      "recall_at_k": 0.8889,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_k": 0.9218,
+      "mean_latency_ms": 28.35
+    },
+    "hybrid": {
+      "cases": 5,
+      "failed_checks": 0,
+      "precision_at_k": 0.8889,
+      "returned_precision": 1.0,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_k": 1.0,
+      "mean_latency_ms": 20.05
+    },
+    "hybrid_reranked": {
+      "cases": 5,
+      "failed_checks": 0,
+      "precision_at_k": 0.6667,
+      "returned_precision": 0.7778,
+      "recall_at_k": 0.7778,
+      "reciprocal_rank": 0.7778,
+      "ndcg_at_k": 0.7449,
+      "mean_latency_ms": 21.9
+    },
+    "hybrid_cross_encoder": {
+      "cases": 5,
+      "failed_checks": 0,
+      "precision_at_k": 0.8889,
+      "returned_precision": 1.0,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_k": 1.0,
+      "mean_latency_ms": 45.24
+    }
+  },
+  "results": [
+    {
+      "mode": "vector",
+      "case": "funds_filter",
+      "checks_passed": true,
+      "latency_ms": 22.37,
+      "retrieved": [
+        [
+          "SOP-PAY-001",
+          3,
+          2
+        ],
+        [
+          "SOP-PAY-001",
+          3,
+          1
+        ]
+      ],
+      "metrics": {
+        "precision_at_k": 0.6666666666666666,
+        "returned_precision": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_k": 1.0
+      }
+    },
+    {
+      "mode": "vector",
+      "case": "fx_filter",
+      "checks_passed": true,
+      "latency_ms": 32.41,
+      "retrieved": [
+        [
+          "SOP-FX-001",
+          2,
+          3
+        ],
+        [
+          "SOP-FX-001",
+          2,
+          2
+        ],
+        [
+          "SOP-FX-001",
+          2,
+          1
+        ]
+      ],
+      "metrics": {
+        "precision_at_k": 1.0,
+        "returned_precision": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_k": 1.0
+      }
+    },
+    {
+      "mode": "vector",
+      "case": "reversal_search",
+      "checks_passed": true,
+      "latency_ms": 25.63,
+      "retrieved": [
+        [
+          "SOP-REV-001",
+          2,
+          1
+        ],
+        [
+          "SOP-REV-001",
+          2,
+          0
+        ],
+        [
+          "SOP-REV-001",
+          2,
+          2
+        ]
+      ],
+      "metrics": {
+        "precision_at_k": 1.0,
+        "returned_precision": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_k": 1.0
+      }
+    },
+    {
+      "mode": "vector",
+      "case": "empty_tenant",
+      "checks_passed": true,
+      "latency_ms": 22.66,
+      "retrieved": [],
+      "metrics": {
+        "precision_at_k": null,
+        "returned_precision": null,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "ndcg_at_k": null
+      }
+    },
+    {
+      "mode": "vector",
+      "case": "legacy_version_excluded",
+      "checks_passed": true,
+      "latency_ms": 21.92,
+      "retrieved": [],
+      "metrics": {
+        "precision_at_k": null,
+        "returned_precision": null,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "ndcg_at_k": null
+      }
+    },
+    {
+      "mode": "keyword",
+      "case": "funds_filter",
+      "checks_passed": true,
+      "latency_ms": 62.52,
+      "retrieved": [
+        [
+          "SOP-PAY-001",
+          3,
+          2
+        ],
+        [
+          "SOP-PAY-001",
+          3,
+          1
+        ]
+      ],
+      "metrics": {
+        "precision_at_k": 0.6666666666666666,
+        "returned_precision": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_k": 1.0
+      }
+    },
+    {
+      "mode": "keyword",
+      "case": "fx_filter",
+      "checks_passed": true,
+      "latency_ms": 23.09,
+      "retrieved": [
+        [
+          "SOP-FX-001",
+          2,
+          3
+        ],
+        [
+          "SOP-FX-001",
+          2,
+          2
+        ],
+        [
+          "SOP-FX-001",
+          2,
+          1
+        ]
+      ],
+      "metrics": {
+        "precision_at_k": 1.0,
+        "returned_precision": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_k": 1.0
+      }
+    },
+    {
+      "mode": "keyword",
+      "case": "reversal_search",
+      "checks_passed": true,
+      "latency_ms": 22.75,
+      "retrieved": [
+        [
+          "SOP-REV-001",
+          2,
+          1
+        ],
+        [
+          "SOP-REV-001",
+          2,
+          2
+        ],
+        [
+          "SOP-PAY-001",
+          3,
+          2
+        ]
+      ],
+      "metrics": {
+        "precision_at_k": 0.6666666666666666,
+        "returned_precision": 0.6666666666666666,
+        "recall_at_k": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_k": 0.7653606369886217
+      }
+    },
+    {
+      "mode": "keyword",
+      "case": "empty_tenant",
+      "checks_passed": true,
+      "latency_ms": 16.66,
+      "retrieved": [],
+      "metrics": {
+        "precision_at_k": null,
+        "returned_precision": null,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "ndcg_at_k": null
+      }
+    },
+    {
+      "mode": "keyword",
+      "case": "legacy_version_excluded",
+      "checks_passed": true,
+      "latency_ms": 16.73,
+      "retrieved": [],
+      "metrics": {
+        "precision_at_k": null,
+        "returned_precision": null,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "ndcg_at_k": null
+      }
+    },
+    {
+      "mode": "hybrid",
+      "case": "funds_filter",
+      "checks_passed": true,
+      "latency_ms": 20.94,
+      "retrieved": [
+        [
+          "SOP-PAY-001",
+          3,
+          2
+        ],
+        [
+          "SOP-PAY-001",
+          3,
+          1
+        ]
+      ],
+      "metrics": {
+        "precision_at_k": 0.6666666666666666,
+        "returned_precision": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_k": 1.0
+      }
+    },
+    {
+      "mode": "hybrid",
+      "case": "fx_filter",
+      "checks_passed": true,
+      "latency_ms": 21.01,
+      "retrieved": [
+        [
+          "SOP-FX-001",
+          2,
+          3
+        ],
+        [
+          "SOP-FX-001",
+          2,
+          2
+        ],
+        [
+          "SOP-FX-001",
+          2,
+          1
+        ]
+      ],
+      "metrics": {
+        "precision_at_k": 1.0,
+        "returned_precision": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_k": 1.0
+      }
+    },
+    {
+      "mode": "hybrid",
+      "case": "reversal_search",
+      "checks_passed": true,
+      "latency_ms": 21.69,
+      "retrieved": [
+        [
+          "SOP-REV-001",
+          2,
+          1
+        ],
+        [
+          "SOP-REV-001",
+          2,
+          2
+        ],
+        [
+          "SOP-REV-001",
+          2,
+          0
+        ]
+      ],
+      "metrics": {
+        "precision_at_k": 1.0,
+        "returned_precision": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_k": 1.0
+      }
+    },
+    {
+      "mode": "hybrid",
+      "case": "empty_tenant",
+      "checks_passed": true,
+      "latency_ms": 18.3,
+      "retrieved": [],
+      "metrics": {
+        "precision_at_k": null,
+        "returned_precision": null,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "ndcg_at_k": null
+      }
+    },
+    {
+      "mode": "hybrid",
+      "case": "legacy_version_excluded",
+      "checks_passed": true,
+      "latency_ms": 18.33,
+      "retrieved": [],
+      "metrics": {
+        "precision_at_k": null,
+        "returned_precision": null,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "ndcg_at_k": null
+      }
+    },
+    {
+      "mode": "hybrid_reranked",
+      "case": "funds_filter",
+      "checks_passed": true,
+      "latency_ms": 22.97,
+      "retrieved": [
+        [
+          "SOP-PAY-001",
+          3,
+          2
+        ],
+        [
+          "SOP-PAY-001",
+          3,
+          1
+        ]
+      ],
+      "metrics": {
+        "precision_at_k": 0.6666666666666666,
+        "returned_precision": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_k": 1.0
+      }
+    },
+    {
+      "mode": "hybrid_reranked",
+      "case": "fx_filter",
+      "checks_passed": true,
+      "latency_ms": 21.54,
+      "retrieved": [
+        [
+          "SOP-FX-001",
+          2,
+          3
+        ],
+        [
+          "SOP-FX-001",
+          2,
+          2
+        ],
+        [
+          "SOP-FX-001",
+          2,
+          1
+        ]
+      ],
+      "metrics": {
+        "precision_at_k": 1.0,
+        "returned_precision": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_k": 1.0
+      }
+    },
+    {
+      "mode": "hybrid_reranked",
+      "case": "reversal_search",
+      "checks_passed": true,
+      "latency_ms": 23.41,
+      "retrieved": [
+        [
+          "SOP-PAY-001",
+          3,
+          2
+        ],
+        [
+          "SOP-FX-001",
+          2,
+          2
+        ],
+        [
+          "SOP-REV-001",
+          2,
+          2
+        ]
+      ],
+      "metrics": {
+        "precision_at_k": 0.3333333333333333,
+        "returned_precision": 0.3333333333333333,
+        "recall_at_k": 0.3333333333333333,
+        "reciprocal_rank": 0.3333333333333333,
+        "ndcg_at_k": 0.23463936301137822
+      }
+    },
+    {
+      "mode": "hybrid_reranked",
+      "case": "empty_tenant",
+      "checks_passed": true,
+      "latency_ms": 18.84,
+      "retrieved": [],
+      "metrics": {
+        "precision_at_k": null,
+        "returned_precision": null,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "ndcg_at_k": null
+      }
+    },
+    {
+      "mode": "hybrid_reranked",
+      "case": "legacy_version_excluded",
+      "checks_passed": true,
+      "latency_ms": 22.72,
+      "retrieved": [],
+      "metrics": {
+        "precision_at_k": null,
+        "returned_precision": null,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "ndcg_at_k": null
+      }
+    },
+    {
+      "mode": "hybrid_cross_encoder",
+      "case": "funds_filter",
+      "checks_passed": true,
+      "latency_ms": 42.0,
+      "retrieved": [
+        [
+          "SOP-PAY-001",
+          3,
+          1
+        ],
+        [
+          "SOP-PAY-001",
+          3,
+          2
+        ]
+      ],
+      "metrics": {
+        "precision_at_k": 0.6666666666666666,
+        "returned_precision": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_k": 1.0
+      }
+    },
+    {
+      "mode": "hybrid_cross_encoder",
+      "case": "fx_filter",
+      "checks_passed": true,
+      "latency_ms": 48.92,
+      "retrieved": [
+        [
+          "SOP-FX-001",
+          2,
+          3
+        ],
+        [
+          "SOP-FX-001",
+          2,
+          2
+        ],
+        [
+          "SOP-FX-001",
+          2,
+          1
+        ]
+      ],
+      "metrics": {
+        "precision_at_k": 1.0,
+        "returned_precision": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_k": 1.0
+      }
+    },
+    {
+      "mode": "hybrid_cross_encoder",
+      "case": "reversal_search",
+      "checks_passed": true,
+      "latency_ms": 81.53,
+      "retrieved": [
+        [
+          "SOP-REV-001",
+          2,
+          1
+        ],
+        [
+          "SOP-REV-001",
+          2,
+          2
+        ],
+        [
+          "SOP-REV-001",
+          2,
+          0
+        ]
+      ],
+      "metrics": {
+        "precision_at_k": 1.0,
+        "returned_precision": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_k": 1.0
+      }
+    },
+    {
+      "mode": "hybrid_cross_encoder",
+      "case": "empty_tenant",
+      "checks_passed": true,
+      "latency_ms": 25.15,
+      "retrieved": [],
+      "metrics": {
+        "precision_at_k": null,
+        "returned_precision": null,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "ndcg_at_k": null
+      }
+    },
+    {
+      "mode": "hybrid_cross_encoder",
+      "case": "legacy_version_excluded",
+      "checks_passed": true,
+      "latency_ms": 28.58,
+      "retrieved": [],
+      "metrics": {
+        "precision_at_k": null,
+        "returned_precision": null,
+        "recall_at_k": null,
+        "reciprocal_rank": null,
+        "ndcg_at_k": null
+      }
+    }
+  ]
+}

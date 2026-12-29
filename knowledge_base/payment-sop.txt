@@ -1,0 +1,36 @@
+PAYMENT FAILURE RESOLUTION SOP
+Document ID: SOP-PAY-001
+Version: 1.0
+
+Error Code: INSUFFICIENT_FUNDS
+
+Description:
+The payment failed because the available account
+balance was insufficient at the time of processing.
+
+Resolution Procedure:
+1. Retrieve the current transaction status.
+2. Verify the available account balance.
+3. Check existing earmarked amounts.
+4. Verify applicable transaction fees.
+5. Calculate the current funding shortfall.
+6. Ensure sufficient funds are available.
+7. Verify that the original payment was not completed
+   before initiating another payment.
+
+Error Code: BENEFICIARY_ACCOUNT_INVALID
+
+Description:
+The beneficiary account details failed validation.
+
+Resolution Procedure:
+1. Verify the beneficiary account number.
+2. Verify beneficiary bank details.
+3. Confirm the beneficiary account is eligible
+   to receive payments.
+4. Correct invalid beneficiary information.
+5. Verify the original transaction status before retrying.
+
+Escalation:
+Escalate unresolved payment failures to payment
+operations for further investigation.

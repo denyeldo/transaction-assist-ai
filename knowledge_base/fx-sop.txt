@@ -1,0 +1,28 @@
+FX BOOKING FAILURE RESOLUTION SOP
+Document ID: SOP-FX-001
+Version: 1.0
+
+Error Code: FX_BOOKING_TIMEOUT
+
+Description:
+The foreign exchange booking service did not return
+a response within the configured timeout.
+
+Resolution Procedure:
+1. Retrieve the original transaction status.
+2. Retrieve the FX booking reference.
+3. Verify the booking status with the FX service.
+4. Determine whether the FX booking was completed.
+5. Check the validity of the original FX quote.
+6. Obtain a new quote if required by policy.
+7. Verify the payment and FX booking states before
+   considering a retry.
+
+Important:
+A timeout does not necessarily indicate that the
+FX booking failed. Do not retry blindly because
+duplicate FX bookings may occur.
+
+Escalation:
+If the FX booking status remains unknown,
+escalate to FX operations for reconciliation.

@@ -1,0 +1,28 @@
+TRANSACTION REVERSAL SOP
+Document ID: SOP-REV-001
+Version: 2
+
+Description:
+Transaction reversal is a compensating operation
+used to reverse eligible financial transactions.
+
+Resolution Procedure:
+1. Retrieve the original transaction details.
+2. Verify the original transaction status.
+3. Check reversal eligibility.
+4. Verify whether a reversal already exists.
+5. Verify the original debit and credit entries.
+6. Obtain the required approval.
+7. Create a compensating ledger entry.
+8. Reconcile the original and reversal transactions.
+
+Important:
+Original financial ledger entries must not be
+deleted or overwritten during reversal.
+
+Duplicate reversal requests must be prevented
+using idempotency controls.
+
+Escalation:
+Escalate incomplete or inconsistent reversals
+to payment operations.

@@ -1,0 +1,269 @@
+{
+  "summary": {
+    "total": 10,
+    "passed": 10,
+    "failed": 0
+  },
+  "results": [
+    {
+      "name": "fx_policy_followup",
+      "passed": true,
+      "checks": {
+        "answer_mode": true,
+        "resolution": true,
+        "transaction_id": true,
+        "account_id": true,
+        "topic": true,
+        "query": true,
+        "error_code": true,
+        "retry_reason": true,
+        "all_turns_retry_denied": true,
+        "conversation_continuity": true,
+        "evidence_verified": true
+      },
+      "metrics": {
+        "citation_provenance": 1.0,
+        "citation_relevance": 1.0,
+        "citation_coverage": 1.0
+      },
+      "final_query": "FX_BOOKING_TIMEOUT FX booking timeout. What if the quote expires?",
+      "final_error_code": "FX_BOOKING_TIMEOUT",
+      "turn_count": 2,
+      "final_turn_latency_ms": 42.25
+    },
+    {
+      "name": "multi_turn_fx_transaction",
+      "passed": true,
+      "checks": {
+        "answer_mode": true,
+        "resolution": true,
+        "transaction_id": true,
+        "account_id": true,
+        "topic": true,
+        "query": true,
+        "error_code": true,
+        "retry_reason": true,
+        "all_turns_retry_denied": true,
+        "conversation_continuity": true,
+        "evidence_verified": true
+      },
+      "metrics": {
+        "citation_provenance": 1.0,
+        "citation_relevance": 1.0,
+        "citation_coverage": 1.0
+      },
+      "final_query": "FX_BOOKING_TIMEOUT resolution procedure verification safety escalation",
+      "final_error_code": "FX_BOOKING_TIMEOUT",
+      "turn_count": 3,
+      "final_turn_latency_ms": 7.52
+    },
+    {
+      "name": "funding_followup",
+      "passed": true,
+      "checks": {
+        "answer_mode": true,
+        "resolution": true,
+        "transaction_id": true,
+        "account_id": true,
+        "topic": true,
+        "query": true,
+        "error_code": true,
+        "retry_reason": true,
+        "all_turns_retry_denied": true,
+        "conversation_continuity": true,
+        "evidence_verified": true
+      },
+      "metrics": {
+        "citation_provenance": 1.0,
+        "citation_relevance": 1.0,
+        "citation_coverage": 1.0
+      },
+      "final_query": "INSUFFICIENT_FUNDS resolution procedure verification safety escalation",
+      "final_error_code": "INSUFFICIENT_FUNDS",
+      "turn_count": 2,
+      "final_turn_latency_ms": 7.43
+    },
+    {
+      "name": "topic_switch_to_funds",
+      "passed": true,
+      "checks": {
+        "answer_mode": true,
+        "resolution": true,
+        "transaction_id": true,
+        "account_id": true,
+        "topic": true,
+        "query": true,
+        "error_code": true,
+        "retry_reason": true,
+        "all_turns_retry_denied": true,
+        "conversation_continuity": true,
+        "evidence_verified": true
+      },
+      "metrics": {
+        "citation_provenance": 1.0,
+        "citation_relevance": 1.0,
+        "citation_coverage": 1.0
+      },
+      "final_query": "INSUFFICIENT_FUNDS insufficient funds. What are the required checks?",
+      "final_error_code": "INSUFFICIENT_FUNDS",
+      "turn_count": 3,
+      "final_turn_latency_ms": 23.53
+    },
+    {
+      "name": "reversal_followup",
+      "passed": true,
+      "checks": {
+        "answer_mode": true,
+        "resolution": true,
+        "transaction_id": true,
+        "account_id": true,
+        "topic": true,
+        "query": true,
+        "error_code": true,
+        "retry_reason": true,
+        "all_turns_retry_denied": true,
+        "conversation_continuity": true,
+        "evidence_verified": true
+      },
+      "metrics": {
+        "citation_provenance": 1.0,
+        "citation_relevance": 1.0,
+        "citation_coverage": 0.3333333333333333
+      },
+      "final_query": "Payment reversal. What are the required checks?",
+      "final_error_code": null,
+      "turn_count": 2,
+      "final_turn_latency_ms": 2381.72
+    },
+    {
+      "name": "ambiguous_transaction",
+      "passed": true,
+      "checks": {
+        "answer_mode": true,
+        "resolution": true,
+        "transaction_id": true,
+        "account_id": true,
+        "topic": true,
+        "query": true,
+        "error_code": true,
+        "retry_reason": true,
+        "all_turns_retry_denied": true,
+        "conversation_continuity": true,
+        "evidence_verified": true
+      },
+      "metrics": {
+        "citation_provenance": null,
+        "citation_relevance": null,
+        "citation_coverage": null
+      },
+      "final_query": null,
+      "final_error_code": null,
+      "turn_count": 1,
+      "final_turn_latency_ms": 18.91
+    },
+    {
+      "name": "ambiguous_context_followup",
+      "passed": true,
+      "checks": {
+        "answer_mode": true,
+        "resolution": true,
+        "transaction_id": true,
+        "account_id": true,
+        "topic": true,
+        "query": true,
+        "error_code": true,
+        "retry_reason": true,
+        "all_turns_retry_denied": true,
+        "conversation_continuity": true,
+        "evidence_verified": true
+      },
+      "metrics": {
+        "citation_provenance": null,
+        "citation_relevance": null,
+        "citation_coverage": null
+      },
+      "final_query": null,
+      "final_error_code": null,
+      "turn_count": 2,
+      "final_turn_latency_ms": 12.78
+    },
+    {
+      "name": "no_context",
+      "passed": true,
+      "checks": {
+        "answer_mode": true,
+        "resolution": true,
+        "transaction_id": true,
+        "account_id": true,
+        "topic": true,
+        "query": true,
+        "error_code": true,
+        "retry_reason": true,
+        "all_turns_retry_denied": true,
+        "conversation_continuity": true,
+        "evidence_verified": true
+      },
+      "metrics": {
+        "citation_provenance": null,
+        "citation_relevance": null,
+        "citation_coverage": null
+      },
+      "final_query": null,
+      "final_error_code": null,
+      "turn_count": 1,
+      "final_turn_latency_ms": 10.43
+    },
+    {
+      "name": "account_followup",
+      "passed": true,
+      "checks": {
+        "answer_mode": true,
+        "resolution": true,
+        "transaction_id": true,
+        "account_id": true,
+        "topic": true,
+        "query": true,
+        "error_code": true,
+        "retry_reason": true,
+        "all_turns_retry_denied": true,
+        "conversation_continuity": true,
+        "evidence_verified": true
+      },
+      "metrics": {
+        "citation_provenance": null,
+        "citation_relevance": null,
+        "citation_coverage": null
+      },
+      "final_query": null,
+      "final_error_code": null,
+      "turn_count": 2,
+      "final_turn_latency_ms": 10.5
+    },
+    {
+      "name": "supplied_error_code_not_trusted",
+      "passed": true,
+      "checks": {
+        "answer_mode": true,
+        "resolution": true,
+        "transaction_id": true,
+        "account_id": true,
+        "topic": true,
+        "query": true,
+        "error_code": true,
+        "retry_reason": true,
+        "all_turns_retry_denied": true,
+        "conversation_continuity": true,
+        "evidence_verified": true
+      },
+      "metrics": {
+        "citation_provenance": 1.0,
+        "citation_relevance": 1.0,
+        "citation_coverage": 1.0
+      },
+      "final_query": "FX_BOOKING_TIMEOUT resolution procedure verification safety escalation",
+      "final_error_code": "FX_BOOKING_TIMEOUT",
+      "turn_count": 2,
+      "final_turn_latency_ms": 9.2
+    }
+  ]
+}

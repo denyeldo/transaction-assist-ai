@@ -1,0 +1,109 @@
+{
+  "passed": true,
+  "request": {
+    "tenant_id": "BANK001",
+    "query": "Payment reversal procedure",
+    "error_code": null,
+    "top_k": 5,
+    "candidate_k": 20,
+    "min_similarity": 0.3,
+    "search_mode": "hybrid",
+    "rerank": true,
+    "reranker": "cross_encoder"
+  },
+  "iterations_per_mode": 20,
+  "warmup_iterations": 2,
+  "result_count": 5,
+  "uncached": {
+    "requests": 20,
+    "mean_ms": 63.211,
+    "min_ms": 57.203,
+    "max_ms": 67.109,
+    "p50_ms": 63.455,
+    "p95_ms": 66.779,
+    "p99_ms": 67.109
+  },
+  "cached": {
+    "requests": 20,
+    "mean_ms": 3.948,
+    "min_ms": 2.171,
+    "max_ms": 6.219,
+    "p50_ms": 3.435,
+    "p95_ms": 6.157,
+    "p99_ms": 6.219
+  },
+  "speedup": 16.01,
+  "latency_reduction_percent": 93.75,
+  "exact_response_consistent": true,
+  "cache_delta": {
+    "embedding": {
+      "hits": 0,
+      "misses": 0,
+      "evictions": 0,
+      "expirations": 0,
+      "hit_rate": 0.0,
+      "size": 2
+    },
+    "retrieval": {
+      "hits": 20,
+      "misses": 0,
+      "evictions": 0,
+      "expirations": 0,
+      "hit_rate": 1.0,
+      "size": 3
+    }
+  },
+  "checks": {
+    "responses_valid": true,
+    "retrieved_evidence_consistent": true,
+    "retrieval_cache_hits_verified": true,
+    "no_retrieval_cache_misses": true,
+    "no_embedding_cache_access": true
+  },
+  "samples_ms": {
+    "uncached": [
+      63.096,
+      59.884,
+      57.203,
+      61.427,
+      67.109,
+      61.129,
+      66.779,
+      66.352,
+      65.603,
+      65.58,
+      63.818,
+      63.455,
+      65.262,
+      60.936,
+      64.594,
+      66.027,
+      64.544,
+      58.345,
+      62.977,
+      60.093
+    ],
+    "cached": [
+      2.837,
+      2.249,
+      3.435,
+      2.171,
+      6.157,
+      3.471,
+      4.185,
+      3.227,
+      5.735,
+      4.492,
+      5.431,
+      3.425,
+      5.381,
+      3.245,
+      3.16,
+      2.549,
+      4.836,
+      2.967,
+      6.219,
+      3.797
+    ]
+  }
+}
